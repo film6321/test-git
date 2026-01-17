@@ -11,6 +11,8 @@ int  main(){
     cout<<"<<============!! game start !!============>>"<<endl;
      
      do{
+    
+    do{
         cout <<"\nwill you start the game If start(Y/N) : ";
         cin>>start;
         if(start=="n"||start=="N"){
@@ -30,6 +32,8 @@ int  main(){
         
       }while (start!="y"||"n"||"Y"||"N");
       do{
+    }while (start!="y"||"n"||"Y"||"N");
+    do{
     if(ch==1){
             cout<<"\n!!End game!!"<<endl;
             goto ngame;
@@ -39,6 +43,11 @@ int  main(){
            if (ch==2){
            cout<<"\nselect level (easy press: 1 )(normal press: 2 )(hard press: 3 ): ";
            cin>>opt;
+    
+    do{
+    if (ch==2){
+        cout<<"\nselect level (easy press: 1 )(normal press: 2 )(hard press: 3 ): ";
+            cin>>opt;
             if(opt=="1"){
                 mode=1;
                 break;
@@ -55,6 +64,7 @@ int  main(){
                 cout <<"\n!!!please retype.!!!\n";
             }
            }
+        }
         }while (opt!="1"||"2"||"3");
     
     
@@ -85,12 +95,14 @@ int  main(){
             break;
     }
      
+    
         
         cout<<"\ninput answer : ";
                 do{
         cin>>answer;
         if(answer==totel){
              cout <<"\n---->!!correct!!<----"<<endl;
+            cout <<"\n---->!!correct!!<----"<<endl;
             break;
         }
     
@@ -102,6 +114,7 @@ int  main(){
 }
    
    
+
     else if(mode==2){
     srand ((unsigned)time(NULL));
     int random1=rand()%100;
@@ -188,10 +201,12 @@ int  main(){
             cout << random1<<"*"<<random2<<"+"<<random3<<"-"<<random4;
             break;
          case 18 :
+        case 18 :
             totel=random1*random2-random3+random4;
             cout << random1<<"*"<<random2<<"-"<<random3<<"+"<<random4;
             break;
          case 19 :
+        case 19 :
             totel=random1*random2-random3-random4;
             cout << random1<<"*"<<random2<<"-"<<random3<<"-"<<random4;
             break;
@@ -200,6 +215,7 @@ int  main(){
             cout << random1<<""<<random2<<""<<random3<<"*"<<random4;
             break;
    
+
     default :
     cout << "error" ;
     }
@@ -208,6 +224,7 @@ int  main(){
         cin>>answer;
         if(answer==totel){
              cout <<"\n---->!!correct!!<----"<<endl;
+            cout <<"\n---->!!correct!!<----"<<endl;
             break;
         }
     
